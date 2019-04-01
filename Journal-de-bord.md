@@ -1,5 +1,7 @@
 # Journal de bord
+> Ce document regroupe succinctement les étapes du développement de l'application.
 
+## Phase 0
 * Rédaction du cahier des charges
 * État de l'art
     * JMRI
