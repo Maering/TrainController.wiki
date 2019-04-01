@@ -5,7 +5,9 @@
 * TrainController est une application web destinée à une exploitation locale permettant de prendre le contrôle de ses propres trains au travers de l'intellibox Basic IR d'Uhlenbrock.
 
 ## Documents externes
-[Journal de bord](https://github.com/Maering/TrainController/wiki/Journal-de-bord)
+* [Cahier des charges](https://github.com/Maering/TrainController/wiki/cdc)
+* [Journal de bord](https://github.com/Maering/TrainController/wiki/Journal-de-bord)
+* [Liens](https://github.com/Maering/TrainController/wiki/Liens)
 
 ## Références
 * [Communication avec l'Intellibox](https://wiki.rocrail.net/doku.php?id=intellibox-en)
