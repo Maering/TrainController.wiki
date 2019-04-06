@@ -1,57 +1,98 @@
 # Journal de bord
 > Ce document regroupe succinctement les étapes du développement de l'application.
+NB: Les heures indiquées sont approximées car celles-ci n'ont pas été relevées.
 
 ## Phase 0
+> Recherche : 8h
+
 * Rédaction du cahier des charges
 * État de l'art
-    * JMRI
-    * Divers
+  * JMRI
+  * Divers
 * Recherche et documentation
-    * Intellibox Uhlenbrock
-    * Protocole de communication (p50 et p50x)
-    * Utilisation d'un port série en C#
+  * Intellibox Uhlenbrock
+  * Protocole de communication (p50 et p50x)
+  * Utilisation d'un port série en C#
+  * Formattage des données
+  * Sérialisation
 
 ## Phase 1
+> Travail : 6h
+
 - Création du projet en C#
     * Mise en place de la structure
 - Portage du projet en python depuis C#
     * Raison : projet doit être déployable sur Linux or .NET Core ne supporte pas le port série
 
 ## Phase 2
+> Travail : 5h
+
 * Problèmes rencontrés pour obtenir un port série fonctionnel sous Windows
-    * Pas de driver sous Windows
+  * Pas de driver sous Windows
+  * Recherche de drivers et installations/configurations
+  * Machine virtuelle (non fonctionnelle car la couche OS (win10) ne reconnait pas le périphérique)
 * Installation de Debian sur un Raspberry pi3
-    * Perte de temps lors de l'installation de Debian sans interface graphique
-    * Perte de temps avec la reconfiguration de python (passage de 2 à 3.7)
+  * Perte de temps lors de l'installation de Debian sans interface graphique
+  * Perte de temps avec la reconfiguration de python (passage de 2 à 3.7)
+    * Réinstallation et indexage de tous les paquets
 
 ## Phase 3
-- Transmission de données sur le port com et écriture dans un fichier
-- Recherche de logiciel permettant d'ouvrir une session sur un port série
-    * Essaie de **screen**
-    * Utilisation de **minicom** (configuration)
-- Développement de l'application python
-- Problèmes d'encodage des données lors du passage au port série
-- Passage de commande en _P50Xa_ via le port série et le **minicom** fonctionnel
+> Travail : 4h
+
+* Transmission de données sur le port com et écriture dans un fichier
+* Recherche de logiciel permettant d'ouvrir une session sur un port série
+  * Essaie de **screen**
+  * Utilisation de **minicom** (configuration)
 
 ## Phase 4
-* Création d'un site web
-    * Chaque utilisateur possède ses propres trains
-    * L'utilisateur peut sauvegarder des trains et les modifier
-    * L'utilisateur peut consulter toutes les commandes existantes et supportées
+> Travail : 10h
 
-### Todo
+* Développement de l'application python
+* Problèmes d'encodage des données lors du passage au port série
+* Passage de commande en _P50Xa_ via le port série et le **minicom** fonctionnel
+* Tentative de debug de l'API en python
+* L'Intellibox passe en **STOP** lorsqu'elle reçoit une commande
+  * Mauvais formatage du tableau des bits transmis ?
+  * Mauvaise configuration du port série ?
+
+## Phase 5
+> Travail : 4h (mise en place de l'architecture du site-web)
+
+* Création d'un site web
+  * Chaque utilisateur possède ses propres trains
+  * L'utilisateur peut sauvegarder des trains et les modifier
+  * L'utilisateur peut consulter toutes les commandes existantes et supportées
+* Design sommaire du site
+
+## Phase 6
+> Travail : 10h
+
 * Création du panel de gestion des trains en direct
-    * Affichage de tous les trains (icone verte/rouge si actuellement commandé)
-    * Altération des trains en marche
+  * Altération des trains en marche
+* Mise en place d'un controller en js ainsi qu'une classe train contenant les mêmes informations que celle en python dans l'API
+  * Complications lors de l'implémentations, notamment pour la cohérence des données et le formatage de celle-ci entre l'API python et le front-end en JS.
 * Inclusion du code python de gestion des trains au site web
+* Etablissement d'un [protocole](#) de communication avec l'API en python pour gérer les trains
+
+## Phase 7 (TODO)
+> Travail : ??h
+
+* Rédaction propre du protocole de communication avec l'API en python
 * Modification des commandes en _P50Xa_ depuis _P50Xb_
-    * la conversion semble mal s'effectuer lors du transit sur le RS232
+* Déploiement sur le Raspberry Pi3
+* Tests
+
+### Phase 8 (TODO)
+> Travail : ??h
+
 * Validation du fonctionnement du site web
 * Écriture du rapport
 * Écriture du poster
 * Écriture de la présentation
 
-### NiceToHave 
+### NiceToHave
+* panel de gestion des trains en direct
+    * Affichage de tous les trains (icone verte/rouge si actuellement commandé)
 * Découverte des trains en temps réel
     * Affichage des trains connus, non connectés et non commandés
     * Affichage des trains connus, connectés et non commandés
