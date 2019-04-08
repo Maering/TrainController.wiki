@@ -84,7 +84,7 @@ NB: Les heures indiquées sont approximées car celles-ci n'ont pas été relev�
     * Problèmes avec les fichiers static de Django
 * Tests
 
-### Phase 8
+## Phase 8
 > Travail : 3h
 
 * Amélioration de l'ergonomie du dashboard
@@ -94,11 +94,11 @@ NB: Les heures indiquées sont approximées car celles-ci n'ont pas été relev�
 * Rédaction de la communication inter-façade
 * Ajout du retour chariot pour chaque envoie sur le port série
 
-#### TODO
+### TODO
 - Validation à effectuer
 - Changer la sortie _ttyUSB0_ par un fichier quelconque
 
-### Phase 9 (TODO)
+## Phase 9 (TODO)
 > Travail : ??h
 
 * Validation du fonctionnement du site web
