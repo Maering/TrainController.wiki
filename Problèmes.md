@@ -1,5 +1,3 @@
-# Problèmes
-
 ## Ecriture sur le port série _ttyUSB0_
 Avec minicom, l'envoie de commande vers l'Intellibox s'effectue sans trop de complication.\
 Cependant, avec l'API et la bibliothèque [pySerial](https://buildmedia.readthedocs.org/media/pdf/pyserial/latest/pyserial.pdf) les bytes semblent bien écrient sur le port mais l'Intellibox ne réagit pas.
