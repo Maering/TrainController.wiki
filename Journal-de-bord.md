@@ -82,7 +82,21 @@ NB: Les heures indiquées sont approximées car celles-ci n'ont pas été relev�
 * Déploiement sur le Raspberry Pi3
 * Tests
 
-### Phase 8 (TODO)
+### Phase 8
+> Travail : 3h
+
+* Amélioration de l'ergonomie du dashboard
+* Ajout de la fonction Stop aux trains
+* Ajout du onclick pour Go et Stop (Intellibox)
+* Rédaction du protocole de communication
+* Rédaction de la communication inter-façade
+* Ajout du retour chariot pour chaque envoie sur le port série
+
+#### TODO
+- Validation à effectuer
+- Changer la sortie _ttyUSB0_ par un fichier quelconque
+
+### Phase 9 (TODO)
 > Travail : ??h
 
 * Validation du fonctionnement du site web
