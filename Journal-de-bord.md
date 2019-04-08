@@ -74,12 +74,14 @@ NB: Les heures indiquées sont approximées car celles-ci n'ont pas été relev�
 * Inclusion du code python de gestion des trains au site web
 * Etablissement d'un [protocole](#) de communication avec l'API en python pour gérer les trains
 
-## Phase 7 (TODO)
-> Travail : ??h
+## Phase 7
+> Travail : 2h
 
-* Rédaction propre du protocole de communication avec l'API en python
 * Modification des commandes en _P50Xa_ depuis _P50Xb_
 * Déploiement sur le Raspberry Pi3
+    * Problèmes avec Apache
+    * Problèmes avec NGINX
+    * Problèmes avec les fichiers static de Django
 * Tests
 
 ### Phase 8
