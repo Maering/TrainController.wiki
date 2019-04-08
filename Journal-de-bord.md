@@ -102,6 +102,7 @@ NB: Les heures indiquées sont approximées car celles-ci n'ont pas été relev�
 > Travail : ??h
 
 * Validation du fonctionnement du site web
+* Vidéo montrant le fonctionnement
 * Écriture du rapport
 * Écriture du poster
 * Écriture de la présentation
