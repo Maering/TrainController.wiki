@@ -94,9 +94,14 @@ NB: Les heures indiquées sont approximées car celles-ci n'ont pas été relev�
 * Rédaction de la communication inter-façade
 * Ajout du retour chariot pour chaque envoie sur le port série
 
-### TODO
+## Phase 8.1
+> Travail : 1h30
 - Validation à effectuer
-- Changer la sortie _ttyUSB0_ par un fichier quelconque
+    - Ne fonctionne pas
+    - Le port série est bien configuré
+    - Fin de ligne, timeout et break sont transmis
+    - Pipeline flush après écriture
+- Changer la sortie _ttyUSB0_ par un fichier quelconque impossible avec la bibliothèque pySerial
 
 ## Phase 9 (TODO)
 > Travail : ??h
