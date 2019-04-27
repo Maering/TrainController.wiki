@@ -15,9 +15,20 @@ La conception s'est effectuée en deux temps, le plus important était de réuni
 Puis dans un second temps de réaliser la conception de l'API python TrainController.
 
 ## Fonctionnalités
-TrainController réplique les actions que l'utilisateur pourraient entreprendre en intéragissant physiquement avec l'Intellibox.
-
+TrainController réplique les actions que l'utilisateur pourraient entreprendre en intéragissant physiquement avec l'Intellibox.\
 Cependant, l'avantage de TrainController est l'abstraction avec les interactions physiques permettant de gérer un nombre plus élévé de matériel simultanément et d'obtenir des informations en temps réel sur l'ensemble du réseau ferroviaire.
+
+La mise en mouvement d'un train, le contrôle de sa direction, ses feux et autres paramètres ainsi que de l'Intellibox sont des actions disponibles dans la version actuelle de TrainController.\
+Dans le futur pourraient venir s'y ajouter les fonctionnalités permettant de gérer les aiguillages et les feux directement.
+
+![](./img/dashboard.png)
+
+Sur le dashboard on retrouve la mise à disposition de toutes ses commandes sous la forme de multiples boutons pour chaque train présent sur le réseau et enregistré au préalable au près de l'API TrainController.
+Ici on peut notamment voir un train s'appellant _Tractor_ possédant comme _lokAdress_ la valeur 24.
+Sur la droite de ces informations figurent 3 boutons, le premier permet de ralentir le train, le second d'augmenter sa vitesse et le dernier d'effectuer un arrêt d'urgence.\
+La vitesse d'un train est défini par des paliers, un total de 14 paliers permet une gestion fine de la vitesse.
+
+Les boutons _Go!_ et _Stop!_ remplisse les mêmes fonctionnalités que ceux présent en haut à droite de la véritable Intellibox.
 
 ## Prise en main
 Pour exploiter TrainController, soit l'API en python, il suffit de l'intégrer au projet souhaité.
@@ -39,3 +50,7 @@ Les principales difficultés rencontrées se sont situées dans le domaine de l'
 La collecte d'informations sur le fonctionnement de l'Intellibox et des commandes s'est également montré chornophage. Notamment car Uhlenbrock ne fournit plus le manuel pour développeur pour les Intellibox d'anciennes générations ni les protocoles P50x et déclinaisons comme P50Xb ou P50Xa avec leurs documentations.
 
 Le déploiement du site web en local s'est révélé trop complexe pour un projet ne portant pas cette technologie d'interaction, cette solution a donc été abandonné au profit d'un site foncitonnant en _Debug_ afin de ne pas avoir recours à _Nginx_ et aux problèmes liés aux fichiers "static".
+
+## Conclusion
+TrainController est prêt à l'utilisation cependant pour des raisons obscures les ordres ne transitent jusqu'à l'Intellibox malgré que _pySerial_ retourne un nombre valide de byte écrits sur le port série rélié à celle-ci.
+Le site web est également fonctionnel et le dashboard permet de contrôler les trains présents sur le réseau.
