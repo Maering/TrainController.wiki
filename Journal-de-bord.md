@@ -72,7 +72,7 @@ NB: Les heures indiquées sont approximées car celles-ci n'ont pas été relev�
 * Mise en place d'un controller en js ainsi qu'une classe train contenant les mêmes informations que celle en python dans l'API
   * Complications lors de l'implémentations, notamment pour la cohérence des données et le formatage de celle-ci entre l'API python et le front-end en JS.
 * Inclusion du code python de gestion des trains au site web
-* Etablissement d'un [protocole](#) de communication avec l'API en python pour gérer les trains
+* Etablissement d'un [protocole](https://github.com/Maering/TrainController/wiki/API-Python) de communication avec l'API en python pour gérer les trains
 
 ## Phase 7
 > Travail : 2h
