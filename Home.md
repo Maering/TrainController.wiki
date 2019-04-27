@@ -11,6 +11,7 @@
 ## Documents externes
 * [Cahier des charges](https://github.com/Maering/TrainController/wiki/cdc)
 * [Journal de bord](https://github.com/Maering/TrainController/wiki/Journal-de-bord)
+* [Problèmes rencontrés](https://github.com/Maering/TrainController/wiki/Problèmes)
 * [Liens](https://github.com/Maering/TrainController/wiki/Liens)
 
 ## Références
