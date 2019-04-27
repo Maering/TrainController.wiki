@@ -74,17 +74,25 @@ NB: Les heures indiquées sont approximées car celles-ci n'ont pas été relev�
 * Inclusion du code python de gestion des trains au site web
 * Etablissement d'un [protocole](#) de communication avec l'API en python pour gérer les trains
 
-## Phase 7 (TODO)
-> Travail : ??h
+## Phase 7
+> Travail : 6h
 
 * Rédaction propre du protocole de communication avec l'API en python
 * Modification des commandes en _P50Xa_ depuis _P50Xb_
 * Déploiement sur le Raspberry Pi3
+	* Difficutés
+	* Apache
+	* NGINX
+	* Production -> Debug (impossible de server les fichiers static, retour au mode DEBUG)
 * Tests
+	* N'arrive pas à lire depuis le port série
+	* les ordres semblent ne pas s'envoyer
 
 ### Phase 8 (TODO)
 > Travail : ??h
 
+* Afficher la vitesse actuelle
+* Ajouter le frein d'urgence
 * Validation du fonctionnement du site web
 * Écriture du rapport
 * Écriture du poster
