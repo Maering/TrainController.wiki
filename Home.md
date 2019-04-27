@@ -1,6 +1,8 @@
 # Bienvenue sur le wiki de TrainController !
 > en cours de développement
 
+![Erreur lors du chargement de l'image du poster](https://github.com/Maering/TrainController/wiki/img/poster-complete.png)
+
 ## Quésako ?
 * TrainController est une application web destinée à une exploitation locale permettant de prendre le contrôle de ses propres trains au travers de l'intellibox Basic IR d'Uhlenbrock.
 
