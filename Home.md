@@ -4,6 +4,10 @@
 ## Quésako ?
 * TrainController est une application web destinée à une exploitation locale permettant de prendre le contrôle de ses propres trains au travers de l'intellibox Basic IR d'Uhlenbrock.
 
+## Informations sur le fonctionnement
+* [API Python](https://github.com/Maering/TrainController/wiki/API-Python)
+* [Communication JavaScript <-> API Python](https://github.com/Maering/TrainController/wiki/Communication)
+
 ## Documents externes
 * [Cahier des charges](https://github.com/Maering/TrainController/wiki/cdc)
 * [Journal de bord](https://github.com/Maering/TrainController/wiki/Journal-de-bord)

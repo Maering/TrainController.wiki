@@ -75,25 +75,55 @@ NB: Les heures indiquées sont approximées car celles-ci n'ont pas été relev�
 * Etablissement d'un [protocole](#) de communication avec l'API en python pour gérer les trains
 
 ## Phase 7
-> Travail : 6h
+> Travail : 2h
 
-* Rédaction propre du protocole de communication avec l'API en python
 * Modification des commandes en _P50Xa_ depuis _P50Xb_
 * Déploiement sur le Raspberry Pi3
-	* Difficutés
-	* Apache
-	* NGINX
-	* Production -> Debug (impossible de server les fichiers static, retour au mode DEBUG)
+    * Problèmes avec Apache
+    * Problèmes avec NGINX
+    * Problèmes avec les fichiers static de Django
 * Tests
 	* N'arrive pas à lire depuis le port série
 	* les ordres semblent ne pas s'envoyer
 
-### Phase 8 (TODO)
+## Phase 8
+> Travail : 3h
+
+* Amélioration de l'ergonomie du dashboard
+* Ajout de la fonction Stop aux trains
+* Ajout du onclick pour Go et Stop (Intellibox)
+* Rédaction du protocole de communication
+* Rédaction de la communication inter-façade
+* Ajout du retour chariot pour chaque envoie sur le port série
+
+## Phase 8.1
+> Travail : 1h30
+- Validation à effectuer
+    - Ne fonctionne pas
+    - Le port série est bien configuré
+    - Fin de ligne, timeout et break sont transmis
+    - Pipeline flush après écriture
+- Changer la sortie _ttyUSB0_ par un fichier quelconque impossible avec la bibliothèque pySerial
+
+## Phase 8.2
+> Travail : 3h
+
+* Tentative de correction la communication via RS232 (2h)
+    * [Problème semblable](https://stackoverflow.com/questions/20596908/serial-communication-works-in-minicom-but-not-in-python)
+    * [UART](https://www.raspberrypi.org/forums/viewtopic.php?t=97499)
+    * [UART](https://stackoverflow.com/questions/36551036/utf-8-problems-in-writing-a-uart-console-on-a-microcontroller)
+    * [Gestion RS232](https://unix.stackexchange.com/questions/355853/find-and-kill-the-process-that-is-using-a-serial-port)
+    * [pySerial](https://stackoverflow.com/questions/22275079/pyserial-write-wont-take-my-string)
+    * [pySerial documentation](https://pyserial.readthedocs.io/en/latest/shortintro.html)
+* Rédaction du rapport
+
+## Phase 9 (TODO)
 > Travail : ??h
 
 * Afficher la vitesse actuelle
 * Ajouter le frein d'urgence
 * Validation du fonctionnement du site web
+* Vidéo montrant le fonctionnement
 * Écriture du rapport
 * Écriture du poster
 * Écriture de la présentation
