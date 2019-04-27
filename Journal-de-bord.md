@@ -121,12 +121,9 @@ NB: Les heures indiquées sont approximées car celles-ci n'ont pas été relev�
 > Travail : ??h
 
 * Afficher la vitesse actuelle
-* Ajouter le frein d'urgence
-* Validation du fonctionnement du site web
 * Vidéo montrant le fonctionnement
-* Écriture du rapport
-* Écriture du poster
-* Écriture de la présentation
+* poster
+* présentation
 
 ### NiceToHave
 * panel de gestion des trains en direct
