@@ -53,4 +53,4 @@ Le déploiement du site web en local s'est révélé trop complexe pour un proje
 
 ## Conclusion
 TrainController est prêt à l'utilisation cependant pour des raisons obscures les ordres ne transitent jusqu'à l'Intellibox malgré que _pySerial_ retourne un nombre valide de byte écrits sur le port série rélié à celle-ci.
-Le site web est également fonctionnel et le dashboard permet de contrôler les trains présents sur le réseau.
+Le site web est également fonctionnel et le dashboard permetterait de contrôler les trains présents sur le réseau si le transit des données était fonctionnel.
