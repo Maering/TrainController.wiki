@@ -9,12 +9,18 @@ La communication avec l'Intellibox Basic est basée sur le protocole P50X, notam
 Dans le fichier **business.py** à l'intérieur du dossier **TrainControllerApp**, se trouve les classes de cette API python.
 
 * Par défaut la configuration est la suivante
-    * Port     : ttyUSB0
-    * Baudrate : 19200
-    * Parity   : PARITY_NONE
-    * Stopbits : STOPBITS_TWO
+```python
+    Port     : ttyUSB0
+    Baudrate : 19200
+    Parity   : PARITY_NONE
+    Stopbits : STOPBITS_TWO
+    timeout  : 0.25 # seconds
+    rtscts   : False (Software control)
+    dsrdtr   : True (Hardware control)
+    xonxoff  : True
+```
 
-Le **Controller**, lors de son initialisation connecte le port série et envoit immédiatement la commande 'xZzA1' permettant d'activer uniquement le protocole p50 sur l'intellibox.
+Le **Controller**, lors de son initialisation connecte le port série et envoie immédiatement la commande 'xZzA1' permettant d'activer uniquement le protocole p50 sur l'intellibox.
 
 ## Protocole
 Chaque instruction doit être envoyée à la function **process(action, \*params)** du **Controller**.
