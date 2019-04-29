@@ -1,4 +1,6 @@
-# From scratch
+# Liens consultés dans le cadre de la phase d'analyse du projet
+
+## From scratch
 * [Guide de commande digitale](http://cdmrail.free.fr/Doc_PDF/CDM_Rail_Guide_Digital.pdf)
 * [Explication sur l'utilisation de l'Intellibox et du protocole P50X via rs232](http://www.espacerails.com/modelisme/article-44-intellibox--le-protocole-p50x.html)
 * [Description brève de l'Intellibox](http://www.rjftrains.com/intellibox/intellibox.htm)
@@ -9,7 +11,7 @@
 	* https://www.uhlenbrock.de/de_DE/service/download/handbook/en/Bes65050e.pdf
 	* https://manualsbrain.com/en/manuals/674425/?page=156
 
-# JMRI
+## JMRI
 * [Homepage](http://jmri.sourceforge.net/)
 * [Informations techniques](http://jmri.sourceforge.net/help/en/html/doc/Technical/index.shtml)
 
@@ -27,7 +29,7 @@
 - Intellibox
 	* http://jmri.sourceforge.net/help/en/html/hardware/loconet/Uhlenbrock.shtml
 
-# Autres
+## Autres
 * [Bogobit](https://www.bogobit.de/decoder/)
 * [DCC++](https://dccwiki.com/DCC_Projects)
 * [Pi4J](http://pi4j.com/) API orientée objets pour l'abstraction low-level
