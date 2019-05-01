@@ -52,5 +52,5 @@ La collecte d'informations sur le fonctionnement de l'Intellibox et des commande
 Le déploiement du site web en local s'est révélé trop complexe pour un projet ne portant pas cette technologie d'interaction, cette solution a donc été abandonné au profit d'un site fonctionnant en _Debug_ afin de ne pas avoir recours à _Nginx_ et aux problèmes liés aux fichiers "static".
 
 ## Conclusion
-TrainController est prêt à l'utilisation cependant pour des raisons obscures les ordres ne transitent jusqu'à l'Intellibox malgré que _pySerial_ retourne un nombre valide de byte écrits sur le port série câblé à celle-ci.
+TrainController est prêt à l'utilisation cependant pour des raisons obscures les ordres ne transitent pas jusqu'à l'Intellibox malgré que _pySerial_ retourne un nombre valide de byte écrits sur le port série câblé à celle-ci.
 Le site web est également fonctionnel et le dashboard permettrait de contrôler les trains présents sur le réseau si le transit des données était fonctionnel.
